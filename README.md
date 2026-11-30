@@ -5,7 +5,7 @@ Versi statis interaktif dari portofolio Riza Aditya, dioptimalkan untuk hosting 
 ## Fitur Interaktif (Vanilla JavaScript):
 1. **Smooth Page Transitions**: Perpindahan halaman mulus tanpa layar berkedip/reload (PJAX Client-side Router).
 2. **Interactive Project Modal**: Klik kartu proyek pada menu Portfolio untuk melihat detail, screenshot, tag, dan link aksi dalam popup modal.
-3. **Animated Category Filter**: Filter kategori proyek (All, Mobile Apps, Academic, System Design, Videografi) dengan transisi visual halus.
+3. **Animated Category Filter**: Filter kategori proyek (All, Web Apps, Mobile Apps, Academic, System Design, Videografi) dengan transisi visual halus.
 4. **Click-to-Copy with Toast**: Klik pada kartu Email atau WhatsApp di halaman Contact untuk langsung menyalin ke clipboard dengan notifikasi toast.
 5. **Responsive**: Layout adaptif untuk Desktop dan Mobile.
 

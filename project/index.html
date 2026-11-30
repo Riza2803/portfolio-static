@@ -59,6 +59,7 @@
 
 <div class="portfolio-filters">
     <button class="filter-btn active" onclick="filterProjects('all', this)">ALL</button>
+    <button class="filter-btn" onclick="filterProjects('web', this)">WEB APPS</button>
     <button class="filter-btn" onclick="filterProjects('mobile', this)">MOBILE APPS</button>
     <button class="filter-btn" onclick="filterProjects('academic', this)">ACADEMIC</button>
     <button class="filter-btn" onclick="filterProjects('system', this)">SYSTEM DESIGN</button>
@@ -66,6 +67,26 @@
 </div>
 
 <div class="portfolio-grid">
+            <div class="project-card" data-category="web">
+        <div class="project-thumb" style="background: #FFFFFF;">
+            <img src="/img/pos-tahutempe.png" alt="Sistem POS &amp; Akuntansi Tahu Tempe Mang Odoy" width="1024" height="1024"
+                  style="object-fit: contain; padding: 12px;" >
+        </div>
+        <div class="project-body">
+            <div class="project-cat">WEB APP</div>
+            <div class="project-title">Sistem POS &amp; Akuntansi Tahu Tempe Mang Odoy</div>
+            <p class="project-desc">Sistem POS kasir, pembukuan kas harian, kontrol piutang warung langganan, dan manajemen bahan baku pabrik tahu tempe.</p>
+            <div class="project-footer">
+                <div>
+                                        <span class="tag-pill">Laravel</span>
+                                        <span class="tag-pill">PHP</span>
+                                        <span class="tag-pill">SQLite</span>
+                                        <span class="tag-pill">Tailwind CSS</span>
+                                    </div>
+                <a class="project-link" href="https://github.com/Riza2803/Sistem-POS-TahuTempe" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+        </div>
+    </div>
             <div class="project-card" data-category="mobile">
         <div class="project-thumb" style="background: #282828;">
             <img src="/img/mywork.png" alt="MyWork: Task &amp; Schedule Manager" width="1024" height="1024"
